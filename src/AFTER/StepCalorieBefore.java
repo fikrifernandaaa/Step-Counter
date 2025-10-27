@@ -36,6 +36,7 @@ class StepCounter implements ProgressDisplay {
         System.out.println("Distance: " + getDistance() + " km");
         System.out.println("Goal: " + percent + "%");
         System.out.println("Time: " + getTotalMinutes() + " minutes");
+        System.out.printf("=== Tetap Semangat ===");
         if (getSteps() >= goal) System.out.println("Goal reached!");
     }
 
